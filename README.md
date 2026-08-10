@@ -1,3 +1,5 @@
+
+
 # agents-lab
 
 Laboratório local-first para curar, testar e distribuir primitivas reutilizáveis para agentes de IA, com foco atual no ecossistema Pi.
@@ -48,7 +50,7 @@ Detalhes da stack: [packages/pi-stack/README.md](./packages/pi-stack/README.md).
 | `@aretw0/pi-stack` | Installer, extensões, tema e governança da stack |
 | `@aretw0/git-skills` | Skills `commit`, `git-workflow`, `github`, `glab` |
 | `@aretw0/web-skills` | Skills de pesquisa/ferramentas web, incluindo CDP local |
-| `@aretw0/pi-skills` | Skills para criar/testar skills, extensoes, temas e prompts Pi |
+| `@aretw0/pi-skills` | Skills para criar/testar skills, extensões, temas e prompts Pi |
 | `@aretw0/lab-skills` | Skills de curadoria: intake, primitive cultivation, stack feedback e provider discovery |
 
 ## Terceiros Curados
